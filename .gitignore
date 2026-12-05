@@ -26,8 +26,10 @@ dist-ssr
 # Sensitive & Environment Files
 .env
 .env.*
+!.env.example
+!.env.template
 .gemini/
-.agents/
+.agents/teamwork/
 
 # Local Documentation Files
 SETUP_NOTES.md

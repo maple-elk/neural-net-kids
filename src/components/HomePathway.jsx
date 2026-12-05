@@ -11,7 +11,7 @@ import {
   TrendingDown,
   Zap,
 } from 'lucide-react'
-import { useLearning } from '../context/LearningContext.jsx'
+import { useLearning } from '../context/useLearning.js'
 import { PATHWAY_META, STAGES } from '../utils/pathwayLoader.js'
 import { playClick } from '../utils/sound.js'
 

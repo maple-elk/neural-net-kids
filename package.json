@@ -9,7 +9,8 @@
     "build": "vite build",
     "test": "vitest run",
     "lint": "oxlint",
-    "check": "vitest run && oxlint && vite build",
+    "check": "vitest run && oxlint",
+    "check:full": "npm run check && npm run build",
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"

@@ -1,11 +1,10 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { LearningContext } from './useLearning.js'
 import { setSoundEnabled as syncSoundEnabled } from '../utils/sound.js'
 
 const COMPLETED_STORAGE_KEY = 'brainspark:completedStages'
 const SOUND_STORAGE_KEY = 'brainspark:soundEnabled'
 const LEGACY_MODE_STORAGE_KEY = 'brainspark:mode'
-
-const LearningContext = createContext(null)
 
 function parseHashRoute() {
   if (typeof window === 'undefined') return '/'
@@ -178,12 +177,4 @@ export function LearningProvider({ children }) {
   )
 
   return <LearningContext.Provider value={value}>{children}</LearningContext.Provider>
-}
-
-export function useLearning() {
-  const ctx = useContext(LearningContext)
-  if (!ctx) {
-    throw new Error('useLearning must be used inside a LearningProvider')
-  }
-  return ctx
 }

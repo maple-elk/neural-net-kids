@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
-import { LearningProvider, useLearning } from './context/LearningContext.jsx'
+import { LearningProvider } from './context/LearningContext.jsx'
+import { useLearning } from './context/useLearning.js'
 import Layout from './components/Layout.jsx'
 import HomePathway from './components/HomePathway.jsx'
 

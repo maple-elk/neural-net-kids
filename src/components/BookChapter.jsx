@@ -9,7 +9,7 @@ import {
   FlaskConical,
   Sparkles,
 } from 'lucide-react'
-import { useLearning } from '../context/LearningContext.jsx'
+import { useLearning } from '../context/useLearning.js'
 import { getStageById, STAGES } from '../utils/pathwayLoader.js'
 import { playClick, playSuccess } from '../utils/sound.js'
 
